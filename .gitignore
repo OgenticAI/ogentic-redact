@@ -75,3 +75,6 @@ tests/vectors/.tmp/
 # Linear MCP server debug log — written into the repo root by whichever
 # directory the server is launched from. Local tooling output, not ours.
 linear_api.log
+
+# Added by the OgenticAI factory kit sync (agent-factory)
+.claude/worktrees/
